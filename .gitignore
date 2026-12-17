@@ -1,0 +1,24 @@
+# Arquivos temporários
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# Java / Maven
+target/
+*.class
+*.war
+*.jar
+.idea/
+.vscode/
+
+# Segredos e configurações locais
+.env
+.env.*
+*.pem
+*.key
+secrets/
+local-config/
+
+# Exceção: arquivos de exemplo podem ser versionados com valores fictícios.
