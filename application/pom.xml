@@ -15,7 +15,6 @@
   </properties>
 
   <dependencies>
-    <!-- "provided": o Tomcat ja traz essa API, entao ela nao vai dentro do WAR -->
     <dependency>
       <groupId>jakarta.servlet</groupId>
       <artifactId>jakarta.servlet-api</artifactId>
@@ -25,7 +24,6 @@
   </dependencies>
 
   <build>
-    <!-- Nome do WAR = context path: demo.war -> /demo -->
     <finalName>demo</finalName>
     <plugins>
       <plugin>
@@ -38,7 +36,6 @@
         <artifactId>maven-war-plugin</artifactId>
         <version>3.4.0</version>
         <configuration>
-          <!-- Usamos @WebServlet, entao nao precisa de web.xml -->
           <failOnMissingWebXml>false</failOnMissingWebXml>
         </configuration>
       </plugin>

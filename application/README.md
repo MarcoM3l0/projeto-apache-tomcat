@@ -53,9 +53,5 @@ curl -i "http://localhost:8080/demo/?a=2&b=3"
 grep demo.war "$CATALINA_HOME"/logs/catalina.*.log
 ```
 
-Resultado esperado: `HTTP/1.1 200`, a página com "Resultado: Hello world" e, no log, a linha
+Resultado esperado: `HTTP/1.1 200`, a página com resultado e, no log, a linha
 `Deployment of web application archive [.../demo.war] has finished`.
-
-Anexe aqui a captura de tela da página aberta no navegador:
-
-<!-- ![Aplicação em execução](evidencia.png) -->
