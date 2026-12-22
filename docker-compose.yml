@@ -14,7 +14,7 @@ services:
     restart: unless-stopped
 
   tomcat:
-    image: tomcat:10.1-jdk17
+    build: ./application
     container_name: tomcat
     expose:
       - "8080"
@@ -25,17 +25,6 @@ services:
       - external
       - internal
     restart: unless-stopped
-
-  # app:
-  #   build:
-  #     context: ./application
-  #     dockerfile: Dockerfile
-  #   container_name: app
-  #   depends_on:
-  #     - tomcat
-  #   networks:
-  #     - internal
-  #   restart: unless-stopped
 
 networks:
   external:
