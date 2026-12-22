@@ -15,3 +15,6 @@ Vitório Augusto da Piedade Mota : https://drive.google.com/file/d/190TMYUfUg9KQ
 
 Isabelle Saahirah - Configuração do Apache HTTP:
 https://drive.google.com/file/d/1cx5nYVhHvkJBobadaANazrCI43On4Dwh/view?usp=drive_link
+
+Éric Santos - Preparação da VM e ambiente Docker:
+https://drive.google.com/file/d/1ijhGMKFmUWsoXF3hsGD0M0SqYfcXB867/view?usp=drive_link
