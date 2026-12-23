@@ -1,24 +1,16 @@
 # Administração dos servidores
 
-## Objetivo
-Reunir os procedimentos de operação e manutenção dos serviços implantados.
+Execute na raiz do projeto. Registre finalidade, comando e saída sem dados sensíveis.
 
-## Procedimentos a documentar
-- Consultar o estado dos serviços.
-- Iniciar, parar e reiniciar Apache HTTP Server e Tomcat.
-- Habilitar ou desabilitar inicialização automática.
-- Validar arquivos de configuração antes de recarregar serviços.
-- Consultar logs de serviço e aplicação.
-- Verificar portas em escuta e processos associados.
-- Verificar uso de CPU, memória e disco.
-- Aplicar atualizações de segurança de forma controlada.
+| Operação | Comando |
+|---|---|
+| Estado e portas | `docker compose ps -a` e `docker compose port apache 80` |
+| Processos | `docker compose top` |
+| Logs | `docker compose logs --tail=100 apache tomcat` ou `docker compose logs -f` |
+| CPU, memória e disco | `docker stats --no-stream apache tomcat` e `docker system df` |
+| Parar e iniciar os existentes | `docker compose stop` e `docker compose start` |
+| Reiniciar individualmente | `docker compose restart apache` ou `docker compose restart tomcat` |
 
-## Registro de comandos
-Para cada comando utilizado, incluir:
-- Finalidade.
-- Sintaxe.
-- Exemplo executado no ambiente.
-- Saída relevante, sem dados sensíveis.
+Valide a [configuração](configuracao.md) antes de reiniciar. Ambos usam `restart: unless-stopped`. Para mudar a política, edite `restart` no Compose e reaplique com `docker compose up -d`. Verifique o início do Docker no host.
 
-## Logs
-Identificar os caminhos reais dos logs conforme os pacotes e métodos de instalação escolhidos. Não presumir que instalações por pacote e instalações manuais utilizam os mesmos diretórios.
+Em janela de manutenção, registre as imagens atuais com `docker compose images` e a revisão com `git rev-parse HEAD`. Para atualizar o Apache use `docker compose pull apache`. Para atualizar as imagens base do build use `docker compose build --pull tomcat`. Aplique com `docker compose up -d` e confira [o acesso HTTP](../README.md). O WAR está na imagem. Em caso de regressão, restaure as versões anteriores registradas.

@@ -21,7 +21,11 @@ Aplicação web simples (recebe dois números e responde "Hello world") para val
 - Ao clicar em Somar, o resultado exibido é sempre "Hello world" (`/demo/?a=2&b=3`).
 - Entrada inválida mostra uma mensagem de erro (HTTP 400).
 
-## Compilar e empacotar
+## Execução com Compose
+
+Na raiz do repositório, execute `docker compose up -d --build`. O [Dockerfile](Dockerfile) compila e inclui o WAR no Tomcat. Acesse [a aplicação pelo Apache](http://localhost/demo/) na porta padrão. Veja o [roteiro](../README.md).
+
+## Compilar e empacotar localmente (opcional)
 
 Requer JDK 17+ e Maven. Nesta pasta:
 
@@ -31,7 +35,9 @@ mvn clean package
 
 O artefato é gerado em `target/demo.war`.
 
-## Implantar no Tomcat
+## Implantar em Tomcat independente (opcional)
+
+O exemplo a seguir pressupõe instalação local com porta 8080 acessível e implantação automática habilitada. O Compose do projeto não publica essa porta.
 
 `CATALINA_HOME` é a pasta onde o Tomcat foi extraído.
 
@@ -55,7 +61,3 @@ grep demo.war "$CATALINA_HOME"/logs/catalina.*.log
 
 Resultado esperado: `HTTP/1.1 200`, a página com "Resultado: Hello world" e, no log, a linha
 `Deployment of web application archive [.../demo.war] has finished`.
-
-Anexe aqui a captura de tela da página aberta no navegador:
-
-<!-- ![Aplicação em execução](evidencia.png) -->

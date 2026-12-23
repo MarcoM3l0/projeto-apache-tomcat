@@ -1,9 +1,9 @@
-# Configurações
+# Arquivos montados pelo Compose
 
-Armazenar aqui exemplos ou modelos dos arquivos de configuração usados no projeto, organizados por serviço.
+| Arquivo | Destino | Uso |
+|---|---|---|
+| [proxy.conf](apache/proxy.conf) | `/usr/local/apache2/conf.d/proxy.conf` | Proxy de Isabelle, somente leitura |
+| [setenv.sh](tomcat/setenv.sh) | `/usr/local/tomcat/bin/setenv.sh` | JVM configurada por Vitório, somente leitura |
+| [server.xml](tomcat/server.xml) | `/usr/local/tomcat/conf/server.xml` | Arquivo vazio, montagem comentada |
 
-- `apache/`: Virtual Hosts e configurações de proxy.
-- `tomcat/`: configurações do Tomcat.
-- `systemd/`: unidade de serviço personalizada, se houver.
-
-Documentar onde cada arquivo deve ser instalado e como validar sua sintaxe.
+[systemd/1.txt](systemd/1.txt) é um marcador vazio da estrutura inicial. Consulte a [validação](../docs/configuracao.md).
