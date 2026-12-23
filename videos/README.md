@@ -10,11 +10,13 @@ Sugestão de conteúdo:
 4. Resultado obtido.
 
 ## LINKS
-- Éric Santos - Docker Compose:
-https://drive.google.com/file/d/1ijhGMKFmUWsoXF3hsGD0M0SqYfcXB867/view?usp=drive_link
-- Vitório Augusto da Piedade Mota : https://drive.google.com/file/d/190TMYUfUg9KQx7iOC8Mg4zz0iPvfBOpN/view?usp=sharing
-- Isabelle Saahirah - Configuração do Apache HTTP:
-https://drive.google.com/file/d/1cx5nYVhHvkJBobadaANazrCI43On4Dwh/view?usp=drive_link
-- João Victor Nunes - Integração Apache + Tomcat:
-https://drive.google.com/file/d/14q1_p91ALQqQIrG6hhOQriUbW8EpLnDa/view?usp=sharing
+
+| Integrante | Duração |
+|---|---:|
+| [Éric Santos — Docker Compose](https://drive.google.com/file/d/1ijhGMKFmUWsoXF3hsGD0M0SqYfcXB867/view?usp=drive_link) | 6min01s |
+| [Vitório Augusto da Piedade Mota — Tomcat](https://drive.google.com/file/d/190TMYUfUg9KQx7iOC8Mg4zz0iPvfBOpN/view?usp=sharing) | 2min03s |
+| [Isabelle Saahirah — Apache HTTP](https://drive.google.com/file/d/1cx5nYVhHvkJBobadaANazrCI43On4Dwh/view?usp=drive_link) | 1min28s |
+| [João Victor Nunes — Integração Apache + Tomcat](https://drive.google.com/file/d/14q1_p91ALQqQIrG6hhOQriUbW8EpLnDa/view?usp=sharing) | 2min16s |
+| [Mayson Petherson — Aplicação Java](https://drive.google.com/file/d/1-24Thi2DgM8BD1eFNC0GXY-Nn6H4Gg-J/view?usp=sharing) | 1min53s |
+| [José Marco — Coordenação e documentação do projeto Apache e Tomcat](https://drive.google.com/file/d/1E7KmjWXIo167BZgkpyZx1Qjs4_2_-M0b/view?usp=sharing) | A confirmar |
 

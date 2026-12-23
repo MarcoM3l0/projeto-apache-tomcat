@@ -26,44 +26,20 @@ Carregados em `proxy.conf` (na imagem oficial vêm desativados no `httpd.conf` p
 - `ProxyRequests Off`, `ProxyPreserveHost On`, `ProxyPass /` e `ProxyPassReverse /`
 - Acesso ao backend: `<Proxy *> Require all granted`
 
-Observação: o aviso AH00558 pode ainda aparecer no `httpd -t` porque o `conf.d` é incluído via `-c` depois da checagem inicial do Apache. Não impede o proxy de funcionar.
-
 ### Validação e recarga
+
+Na raiz, com os serviços iniciados pelo [roteiro principal](../README.md), valide a sintaxe e os módulos com a inclusão usada pelo Compose. Após alterações no proxy, reinicie o Apache se a validação passar.
+
 ```bash
-docker compose up -d
-docker compose exec apache httpd -t
+docker compose exec apache httpd -t -c 'IncludeOptional conf.d/*.conf'
+docker compose exec apache httpd -M -c 'IncludeOptional conf.d/*.conf'
 docker compose restart apache
 ```
 
-Comandos úteis para conferir o encaminhamento (enquanto não houver aplicação implantada, o Tomcat pode responder 404):
+Confirme o encaminhamento em `/demo/`. O teste isolado `httpd -t` omite o argumento adicional de inicialização.
 
-```bash
-curl -I http://localhost/
-docker compose exec apache bash -c 'exec 3<>/dev/tcp/tomcat/8080 && printf "GET / HTTP/1.0\r\n\r\n" >&3 && head -1 <&3'
-```
+## Apache Tomcat e Java
 
-## Apache Tomcat
-Registrar:
-- Versão.
-- Diretório de instalação.
-- Usuário e grupo do serviço.
-- Arquivos de configuração alterados.
-- Porta e interface de escuta.
-- Unidade systemd.
-- Diretório de implantação da aplicação.
-- Logs.
+O [Dockerfile](../application/Dockerfile) usa Maven com JDK 17 e gera a imagem final a partir de `tomcat:10.1-jdk17`. O [script de Vitório](../configuration/tomcat/setenv.sh) define heap e fuso horário. Confira a JVM com `docker compose exec tomcat java -version` e os argumentos com `docker compose top tomcat`.
 
-## Java
-Registrar:
-- Distribuição e versão do JDK.
-- Método de instalação.
-- Variáveis de ambiente configuradas, se houver.
-- Saída de `java -version`.
-
-## Sistema operacional
-Registrar:
-- Versão do Rocky Linux.
-- Regras de firewall.
-- Usuários e permissões relevantes.
-- Serviços habilitados.
-- Atualizações aplicadas.
+Consulte as [montagens](../configuration/README.md). A operação dos serviços usa Compose. O sistema do host, suas permissões e regras de firewall dependem do ambiente escolhido.
