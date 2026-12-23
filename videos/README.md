@@ -18,4 +18,5 @@ Sugestão de conteúdo:
 | [Isabelle Saahirah — Apache HTTP](https://drive.google.com/file/d/1cx5nYVhHvkJBobadaANazrCI43On4Dwh/view?usp=drive_link) | 1min28s |
 | [João Victor Nunes — Integração Apache + Tomcat](https://drive.google.com/file/d/14q1_p91ALQqQIrG6hhOQriUbW8EpLnDa/view?usp=sharing) | 2min16s |
 | [Mayson Petherson — Aplicação Java](https://drive.google.com/file/d/1-24Thi2DgM8BD1eFNC0GXY-Nn6H4Gg-J/view?usp=sharing) | 1min53s |
+| [José Marco — Coordenação e documentação do projeto Apache e Tomcat](https://drive.google.com/file/d/1E7KmjWXIo167BZgkpyZx1Qjs4_2_-M0b/view?usp=sharing) | A confirmar |
 
